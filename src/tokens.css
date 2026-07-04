@@ -1,0 +1,68 @@
+/* WeatherFlow — Tokens */
+
+:root {
+  /* === Colour Palette (Material 3 inspired, OKLCH-tinted) === */
+  --color-primary: #c9bfff;
+  --color-primary-container: #917eff;
+  --color-on-primary: #2e009c;
+  --color-on-primary-container: #28008a;
+
+  --color-secondary: #bfc3f3;
+  --color-secondary-container: #41466e;
+  --color-on-secondary: #282d54;
+
+  --color-tertiary: #c6c3e3;
+  --color-tertiary-container: #908eac;
+
+  --color-background: #14121b;
+  --color-surface: #14121b;
+  --color-surface-variant: #35333e;
+  --color-on-surface: #e5e0ee;
+  --color-on-surface-variant: #c9c4d8;
+
+  --color-outline: #928ea1;
+  --color-outline-variant: #484555;
+
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+  --color-on-error: #690005;
+
+  /* === Typography === */
+  --font-headline: 'Manrope', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, sans-serif;
+  --font-label: 'Geist', system-ui, sans-serif;
+
+  /* === Spacing === */
+  --space-unit: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 20px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 40px;
+  --space-4xl: 64px;
+
+  /* === Radii === */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-full: 9999px;
+
+  /* === Motion === */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-bounce: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* === Depth === */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky: 200;
+  --z-overlay: 400;
+  --z-nav: 500;
+}
